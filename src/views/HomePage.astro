@@ -10,6 +10,7 @@ import CtaBand from '../components/CtaBand.astro';
 import { SITE } from '../config/site.mjs';
 import { ROUTES, useT, type Lang } from '../i18n/ui';
 import { getProjects } from '../lib/projects';
+import { getCollection } from 'astro:content';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -17,14 +18,18 @@ const t = useT(lang);
 const h = t.home;
 
 // Izgarada tek kart kalmasın: 3'ün katı kadar öne çıkan proje (en fazla 6)
-const featured = (await getProjects(lang)).filter((p) => p.data.onecikan);
+const allProjects = await getProjects(lang);
+const featured = allProjects.filter((p) => p.data.onecikan);
 const n = featured.length < 3 ? featured.length : Math.min(6, featured.length - (featured.length % 3));
 const years = new Date().getFullYear() - SITE.foundedYear;
+// Proje ve kurum sayıları içerikten otomatik hesaplanır; yeni proje eklendikçe güncellenir
+const completed = allProjects.filter((p) => p.data.durum === 'tamamlandi').length;
+const institutions = (await getCollection('kurumlar')).length;
 const stats = [
   { v: years, s: '', label: h.numbers.years },
-  { v: SITE.stats.completedProjects, s: '+', label: h.numbers.projects },
-  { v: SITE.stats.infraKm, s: ' km', label: h.numbers.km },
-  { v: SITE.stats.unitsDelivered, s: '+', label: h.numbers.units },
+  { v: completed, s: '', label: h.numbers.projects },
+  { v: institutions, s: '', label: h.numbers.institutions },
+  { v: SITE.stats.facilitiesServed, s: '+', label: h.numbers.facilities },
 ];
 const fmt = (v: number) => v.toLocaleString(lang === 'en' ? 'en-GB' : 'tr-TR');
 ---

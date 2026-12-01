@@ -89,7 +89,20 @@
   var pad = function (n) { var s = n.toFixed(1); while (s.length < 6) s = '0' + s; return s; };
 
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    // Aç/kapat düğmesi (tercih localStorage'da saklanır; Base.astro sayfa açılışında uygular)
+    var cursorBtn = $('#cursorToggle');
+    var cursorOn = function () { return root.getAttribute('data-cursor') !== 'off'; };
+    if (cursorBtn) {
+      cursorBtn.setAttribute('aria-pressed', String(cursorOn()));
+      cursorBtn.addEventListener('click', function () {
+        var on = !cursorOn();
+        if (on) root.removeAttribute('data-cursor'); else root.setAttribute('data-cursor', 'off');
+        cursorBtn.setAttribute('aria-pressed', String(on));
+        try { localStorage.setItem('maksef-cursor', on ? 'on' : 'off'); } catch (e) {}
+      });
+    }
     window.addEventListener('mousemove', function (e) {
+      if (!cursorOn()) return;
       document.body.classList.add('cad-on');
       chX.style.transform = 'translateY(' + e.clientY + 'px)';
       chY.style.transform = 'translateX(' + e.clientX + 'px)';

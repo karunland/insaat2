@@ -40,9 +40,11 @@ export const SITE = {
   },
 
   // Ana sayfadaki rakamlar
+  // "Tamamlanan proje" ve "kurum / işveren" sayıları sitedeki projelerden ve
+  // kurumlar.yaml'dan OTOMATİK hesaplanır. Aşağıdaki yalnızca elle girilen rakam:
   stats: {
-    completedProjects: 60,
-    infraKm: 25,
-    unitsDelivered: 350,
+    // Bakım-onarım sözleşmeleri kapsamında çalışılan okul, spor salonu,
+    // itfaiye vb. tesis sayısı (tahmini — gerçek sayıyla güncelleyin)
+    facilitiesServed: 50,
   },
 };

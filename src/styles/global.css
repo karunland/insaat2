@@ -645,6 +645,21 @@ body[data-page="project"] .detail-head {
   body.cad-on .crosshair { display: block; }
   .hud-xy { display: inline; }
 }
+/* İmleç efekti aç/kapat düğmesi — yalnızca fareli cihazlarda görünür */
+.cursor-toggle {
+  display: none; align-items: center; justify-content: center;
+  width: 36px; height: 36px; padding: 0;
+  border: 1px dashed var(--line-strong); border-radius: 2px;
+  background: transparent; color: var(--ink); cursor: pointer;
+}
+.cursor-toggle:hover { border-style: solid; }
+.cursor-toggle svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.cursor-toggle circle { fill: currentColor; stroke: none; }
+.cursor-toggle[aria-pressed="true"] { color: var(--accent-text); border-style: solid; }
+.cursor-toggle[aria-pressed="false"] svg { opacity: .45; }
+@media (hover: hover) and (pointer: fine) { .cursor-toggle { display: inline-flex; } }
+:root[data-cursor="off"] .crosshair,
+:root[data-cursor="off"] .hud-xy { display: none !important; }
 
 /* ---------- Duyarlı ---------- */
 @media (max-width: 1080px) {

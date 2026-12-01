@@ -105,6 +105,7 @@ const footKeys: RouteKey[] = ['home', 'about', 'taahhut', 'kentsel', 'projects',
     try {
       var t = localStorage.getItem('maksef-theme');
       if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      if (localStorage.getItem('maksef-cursor') === 'off') document.documentElement.setAttribute('data-cursor', 'off');
     } catch (e) {}
   </script>
   {page === 'home' && (
@@ -146,6 +147,9 @@ const footKeys: RouteKey[] = ['home', 'about', 'taahhut', 'kentsel', 'projects',
     </nav>
     <div class="tools">
       <a class="lang-switch" href={alternates[other]} hreflang={other} lang={other} title={useT(other).langName}>{useT(other).langShort}</a>
+      <button class="cursor-toggle" id="cursorToggle" type="button" aria-label={t.common.cursorAria} title={t.common.cursorAria} aria-pressed="true">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v5M8 10v5M1 8h5M10 8h5" /><circle cx="8" cy="8" r="1.2" /></svg>
+      </button>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label={t.common.themeAria}>
         <span class="tt-dot"></span><span class="tt-label">{t.common.theme}</span>
       </button>
