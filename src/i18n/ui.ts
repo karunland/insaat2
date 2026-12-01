@@ -148,14 +148,14 @@ const tr = {
     areasTag: '',
     areasH: 'Neler <em>yapıyoruz?</em>',
     expTag: 'DENEYİM',
-    expH: 'Üç ilke, <em>her projede.</em>',
+    expH: 'Her projede',
     principles: [
       ['Şartnameye sadakat', 'Projede ne yazıyorsa sahada o uygulanır; malzemeden detaya kadar.'],
       ['Sahada mühendis', 'Her şantiyede sürekli bulunan teknik ekip. Sorunlar masada değil, yerinde çözülür.'],
       ['Açık iletişim', 'İdareye, malike, komşuya: düzenli raporlama ve tek bir muhatap.'],
     ],
     refTag: 'REFERANS KURUMLAR',
-    refH: 'Birlikte çalıştığımız <em>kurumlar.</em>',
+    refH: 'Birlikte çalıştığımız kurumlar',
     refJobs: 'proje',
   },
 
