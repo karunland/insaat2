@@ -6,18 +6,18 @@ yil: 2022
 isveren: ufuk-proje
 konum: "İstanbul Geneli"
 olcek: "İtfaiye İstasyonları"
-ozet: "İstanbul geneli itfaiye teşkilatına ait hizmet binalarının periyodik bakım, onarım ve altyapı güçlendirme çalışmaları."
+ozet: "İstanbul'daki itfaiye teşkilatına ait hizmet binalarının periyodik bakım, onarım ve altyapı güçlendirme çalışmaları."
 kapak: ./02.jpg
 galeri:
   - ./02.jpg
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "10/03/2022"
-  bitis: "31/12/2022"
+  sozlesme: "2022"
+  bitis: "2022"
 ---
 
-İstanbul geneli itfaiye teşkilatına ait hizmet binalarının periyodik bakım, onarım ve altyapı güçlendirme çalışmaları.
+İstanbul'daki itfaiye teşkilatına ait hizmet binalarının periyodik bakım, onarım ve altyapı güçlendirme çalışmaları.
 
 - Araç garajları otomatik endüstriyel kapı sistemleri bakımı ve revizyonu
 - Personel koğuşları, idari odalar ve dinlenme alanlarının yenilenmesi

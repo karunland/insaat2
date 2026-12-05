@@ -6,7 +6,7 @@ yil: 2024
 isveren: ibb-yesil-alan
 konum: "İstanbul Geneli Park ve Yeşil Alanlar"
 olcek: "Modern Kent Donatıları"
-ozet: "İstanbul genelindeki park, koru ve sahil rekreasyon alanlarında modern, hijyenik, vandalizme dirençli ve engelli erişimli kent tuvaletleri imalatı."
+ozet: "İstanbul'daki park, koru ve sahil rekreasyon alanlarında modern, hijyenik, vandalizme dirençli ve engelli erişimli kent tuvaletleri imalatı."
 kapak: ./kapak.jpg
 galeri:
   - ./kapak.jpg
@@ -17,11 +17,11 @@ galeri:
   - ./06.jpg
 onecikan: true
 ihale:
-  sozlesme: "20/03/2024"
-  bitis: "25/04/2025"
+  sozlesme: "2024"
+  bitis: "2025"
 ---
 
-İstanbul genelindeki park, koru ve sahil rekreasyon alanlarında modern, hijyenik, vandalizme dirençli ve engelli erişimli kent tuvaletleri imalatı.
+İstanbul'daki park, koru ve sahil rekreasyon alanlarında modern, hijyenik, vandalizme dirençli ve engelli erişimli kent tuvaletleri imalatı.
 
 - Çelik konstrüksiyon ve prekast panel taşıyıcı sistemli modüler yapı üretimi
 - Engelli ve bebek bakım odası standartlarına tam uyumlu sıhhi donanımlar

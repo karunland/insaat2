@@ -6,7 +6,7 @@ yil: 2022
 isveren: ufuk-proje
 konum: "Anadolu Yakası, İstanbul"
 olcek: "Okul Spor Tesisleri"
-ozet: "Anadolu Yakası genelindeki okul spor salonlarının kapsamlı bakım, onarım ve altyapı iyileştirme çalışmaları."
+ozet: "Anadolu Yakası'ndaki okul spor salonlarının bakım, onarım ve altyapı iyileştirme çalışmaları."
 kapak: ./02.jpg
 galeri:
   - ./02.jpg
@@ -15,11 +15,11 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "10/03/2022"
-  bitis: "31/12/2022"
+  sozlesme: "2022"
+  bitis: "2022"
 ---
 
-Anadolu Yakası genelindeki okul spor salonlarının kapsamlı bakım, onarım ve altyapı iyileştirme çalışmaları.
+Anadolu Yakası'ndaki okul spor salonlarının bakım, onarım ve altyapı iyileştirme çalışmaları.
 
 - Spor salonu çatı dere ve oluk izolasyonlarının yenilenmesi
 - Parke ve kauçuk zeminlerin zımparalanması, cilası ve saha çizgilerinin çizilmesi

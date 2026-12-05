@@ -109,9 +109,9 @@ h1 em, h2 em { font-style: normal; color: var(--accent-text); }
 }
 .btn span { transition: transform .25s var(--ease); }
 .btn:hover span { transform: translateX(4px); }
-.btn-primary { background: var(--accent); border-color: var(--accent-text); color: var(--accent-ink); box-shadow: 4px 4px 0 var(--ink); }
-.btn-primary:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
-.btn-primary:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.btn-primary:active { opacity: .9; }
 .btn-ghost:hover { background: var(--ink); color: var(--paper); }
 .btn-block { width: 100%; }
 .link-arrow { font: 600 14px var(--f-mono); text-decoration: none; border-bottom: 1.5px solid var(--accent); padding-bottom: 3px; }
@@ -579,8 +579,7 @@ body[data-page="project"] .detail-head {
 .cta-inner h2 em { color: var(--accent-on-ink); }
 .cta-inner p { margin: 12px 0 0; opacity: .8; }
 .cta-actions { display: flex; flex-direction: column; gap: 12px; align-items: stretch; position: relative; }
-.cta-inner .btn-primary { box-shadow: 4px 4px 0 var(--paper); }
-.cta-inner .btn-primary:hover { box-shadow: 6px 6px 0 var(--paper); }
+.cta-inner .btn-primary:hover { background: var(--paper); border-color: var(--paper); color: var(--ink); }
 .cta-phone { font: 600 16px var(--f-mono); text-align: center; text-decoration: none; color: var(--accent-on-ink); }
 
 /* ---------- Formlar ---------- */

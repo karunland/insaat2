@@ -6,7 +6,7 @@ yil: 2017
 isveren: hakim-insaat
 konum: "İstanbul"
 olcek: "Okul Spor Salonları"
-ozet: "İstanbul genelinde okul bahçelerine çelik konstrüksiyon ve betonarme taşıyıcı sistemli çağdaş spor salonlarının yapımı."
+ozet: "İstanbul'daki okul bahçelerine çelik konstrüksiyon ve betonarme taşıyıcı sistemli çağdaş spor salonlarının yapımı."
 kapak: ./02.jpg
 galeri:
   - ./02.jpg
@@ -15,10 +15,10 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "17/10/2017"
+  sozlesme: "2017"
 ---
 
-İstanbul genelinde okul bahçelerine çelik konstrüksiyon ve betonarme taşıyıcı sistemli çağdaş spor salonlarının yapımı.
+İstanbul'daki okul bahçelerine çelik konstrüksiyon ve betonarme taşıyıcı sistemli çağdaş spor salonlarının yapımı.
 
 - Çelik çatı makasları ve karkas imalatı
 - Poliüretan zemin kaplamaları ve basketbol/voleybol donanımları

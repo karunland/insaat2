@@ -13,8 +13,8 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "05/08/2021"
-  bitis: "17/01/2022"
+  sozlesme: "2021"
+  bitis: "2022"
 ---
 
 Anadolu Yakasında yer alan itfaiye grup amirlikleri ve istasyonlarının yapısal bakım onarım işleri.

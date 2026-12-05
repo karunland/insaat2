@@ -50,8 +50,8 @@ const tr = {
 
   home: {
     tag: 'PAFTA 00 <i></i> ANA SAYFA',
-    h1: 'Kamunun yapılarında<br><em>sağlam işçilik.</em>',
-    lead: 'Okul, spor salonu, itfaiye, hastane ve üniversite yapılarında yapım, bakım ve onarım işleri üstleniyor; riskli binaları kentsel dönüşümle güvenli yuvalara çeviriyoruz.',
+    h1: 'Lorem ipsum<br><em>dolor sit amet.</em>',
+    lead: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam.',
     btnContact: 'Bize ulaşın',
     btnAreas: 'Faaliyet alanlarımız',
     drawingAria: 'İzometrik yapı yenileme süreci videosu',
@@ -70,8 +70,8 @@ const tr = {
     },
     ticker: ['Taahhüt', 'Kentsel Dönüşüm', 'Kamu Binaları', 'Bakım & Onarım', 'Spor Tesisleri', 'Eğitim Yapıları', 'Prefabrik & Çelik Yapılar', 'Anahtar Teslim'],
     team: {
-      h: 'Sahada ekip, <em>işte disiplin.</em>',
-      p1: 'İstanbul genelinde belediye, üniversite ve kamu kurumlarının yapım, bakım ve onarım işlerini; aynı titizlikle kentsel dönüşüm projelerini yürütüyoruz.',
+      h: '',
+      p1: "İstanbul'daki belediye, üniversite ve kamu kurumlarının yapım, bakım ve onarım işlerini; aynı titizlikle kentsel dönüşüm projelerini yürütüyoruz.",
       p2: 'Kullanımdaki okul, spor salonu ve hizmet binalarında; şartnameye, takvime ve iş güvenliğine bağlı kalarak işi aksatmadan teslim ediyoruz.',
       link: 'Hakkımızda',
       caption: 'Ekip & Saha',
@@ -138,21 +138,21 @@ const tr = {
 
   about: {
     tag: 'PAFTA 01 <i></i> HAKKIMIZDA',
-    h1: 'Söz verdiğimiz işi, <em>söz verdiğimiz gün</em> teslim ederiz.',
-    lead: 'MAKSEF; kamu ihalelerinde altyapı ve bina işlerini üstlenen, kentsel dönüşüm projelerinde ise hak sahipleriyle birlikte yeni yapılar inşa eden bir İstanbul inşaat firmasıdır.',
-    big: 'Şantiyede de, sözleşmede de <em>aynı ciddiyet.</em>',
+    h1: 'Lorem ipsum dolor,<br><em>sit amet consectetur.</em>',
+    lead: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+    big: 'Lorem ipsum dolor <em>sit amet elit.</em>',
     prose: [
-      'Kamu kurumlarıyla çalışmak; şartnameye harfiyen uymayı, iş programını gün gün takip etmeyi ve her hakedişi belgesiyle teslim etmeyi gerektirir. Bu disiplini, kentsel dönüşüm projelerimize de taşıyoruz.',
-      'Kentsel dönüşümde işimiz yalnızca bina yapmak değil: riskli yapı tespitinden anahtar teslime kadar, her hak sahibinin sürecin neresinde olduğunu bildiği şeffaf bir ilişki kurmak.',
+      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+      'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
     ],
     areasTag: '',
     areasH: 'Neler <em>yapıyoruz?</em>',
     expTag: 'DENEYİM',
     expH: 'Her projede',
     principles: [
-      ['Şartnameye sadakat', 'Projede ne yazıyorsa sahada o uygulanır; malzemeden detaya kadar.'],
-      ['Sahada mühendis', 'Her şantiyede sürekli bulunan teknik ekip. Sorunlar masada değil, yerinde çözülür.'],
-      ['Açık iletişim', 'İdareye, malike, komşuya: düzenli raporlama ve tek bir muhatap.'],
+      ['Lorem ipsum dolor', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.'],
+      ['Consectetur adipiscing', 'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.'],
+      ['Sed do eiusmod', 'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.'],
     ],
     refTag: 'REFERANS KURUMLAR',
     refH: 'Birlikte çalıştığımız kurumlar',
@@ -324,8 +324,8 @@ const en: typeof tr = {
 
   home: {
     tag: 'SHEET 00 <i></i> HOME',
-    h1: 'Public buildings,<br><em>solid workmanship.</em>',
-    lead: 'We build, maintain and repair schools, sports halls, fire stations, hospitals and university buildings — and turn at-risk buildings into safe homes through urban renewal.',
+    h1: 'Lorem ipsum<br><em>dolor sit amet.</em>',
+    lead: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam.',
     btnContact: 'Contact us',
     btnAreas: 'What we do',
     drawingAria: 'Isometric building renovation process video',
@@ -412,21 +412,21 @@ const en: typeof tr = {
 
   about: {
     tag: 'SHEET 01 <i></i> ABOUT',
-    h1: 'We deliver what we promise, <em>on the day we promised.</em>',
-    lead: 'MAKSEF is an Istanbul construction company that delivers infrastructure and building works in public tenders, and builds new homes together with owners in urban renewal projects.',
-    big: 'The same rigour <em>on site and on paper.</em>',
+    h1: 'Lorem ipsum dolor,<br><em>sit amet consectetur.</em>',
+    lead: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+    big: 'Lorem ipsum dolor <em>sit amet elit.</em>',
     prose: [
-      'Working with public institutions means following the specification to the letter, tracking the schedule day by day and backing every progress payment with documentation. We bring the same discipline to our urban renewal projects.',
-      'In urban renewal, our job is not only to build: from risk assessment to handover, we build a transparent relationship in which every owner knows where the process stands.',
+      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+      'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
     ],
     areasTag: 'BUSINESS AREAS',
     areasH: 'What <em>we do.</em>',
     expTag: 'EXPERIENCE',
     expH: 'Three principles, <em>every project.</em>',
     principles: [
-      ['True to the spec', 'What the drawings say is what gets built — from materials to details.'],
-      ['Engineers on site', 'A technical team present on every site. Problems are solved where they happen.'],
-      ['Open communication', 'For authorities, owners and neighbours alike: regular reporting and a single point of contact.'],
+      ['Lorem ipsum dolor', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.'],
+      ['Consectetur adipiscing', 'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.'],
+      ['Sed do eiusmod', 'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.'],
     ],
     refTag: 'REFERENCES',
     refH: 'Institutions <em>we work with.</em>',

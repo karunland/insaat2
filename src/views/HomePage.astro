@@ -39,8 +39,8 @@ const fmt = (v: number) => v.toLocaleString(lang === 'en' ? 'en-GB' : 'tr-TR');
       <h1 set:html={h.h1} />
       <p class="lead">{h.lead}</p>
       <div class="hero-actions">
-        <a href={ROUTES.contact[lang]} class="btn btn-primary">{h.btnContact} <span aria-hidden="true">→</span></a>
-        <a href="#alanlar" class="btn btn-ghost">{h.btnAreas} <span aria-hidden="true">↓</span></a>
+        <a href={ROUTES.contact[lang]} class="btn btn-primary">{h.btnContact}</a>
+        <a href="#alanlar" class="btn btn-ghost">{h.btnAreas}</a>
       </div>
     </div>
     <HeroDrawing lang={lang} />

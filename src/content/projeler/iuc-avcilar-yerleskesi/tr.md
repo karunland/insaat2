@@ -16,8 +16,8 @@ galeri:
   - ./05.jpg
 onecikan: true
 ihale:
-  sozlesme: "05/03/2023"
-  bitis: "31/12/2023"
+  sozlesme: "2023"
+  bitis: "2023"
 ---
 
 İstanbul Üniversitesi-Cerrahpaşa Avcılar Yerleşkesinde prefabrik amfi binası, besi çiftliği yerleşkesi ve veteriner fakültesi ek bina bakım onarımı.
