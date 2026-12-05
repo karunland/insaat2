@@ -161,8 +161,8 @@ const tr = {
 
   taahhut: {
     tag: 'PAFTA 02 <i></i> TAAHHÜT',
-    h1: 'Kamunun işi, <em>kamunun güveni.</em>',
-    lead: 'Belediye, üniversite ve kamu kuruluşlarının ihaleyle verdiği yapım, bakım ve onarım işlerini; sözleşme şartlarına, iş programına ve bütçeye bağlı kalarak yürütüyoruz.',
+    h1: 'Lorem ipsum, <em>dolor sit amet.</em>',
+    lead: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam.',
     strip: [
       ['Eğitim & spor yapıları', 'Okul binaları, spor salonları, açık sahalar ve tribünlerde yapım, bakım ve onarım.'],
       ['Kamu binaları', 'İtfaiye istasyonları, hastane teknik binaları, üniversite yerleşkeleri, prefabrik yapılar ve kent donatıları.'],
@@ -174,7 +174,7 @@ const tr = {
 
   kentsel: {
     tag: 'PAFTA 03 <i></i> KENTSEL DÖNÜŞÜM',
-    h1: 'Eski binanız, <em>yeni bir başlangıç.</em>',
+    h1: 'Lorem ipsum, <em>consectetur elit.</em>',
     lead: 'Deprem riski taşıyan binanızı; hak sahipleriyle şeffaf bir süreç içinde yıkıp, bugünün yönetmeliğine göre yeniden inşa ediyoruz.',
     btnApply: 'Başvuru yapın',
     btnProjects: 'Projelerimiz',
@@ -222,7 +222,7 @@ const tr = {
 
   contact: {
     tag: 'PAFTA 05 <i></i> İLETİŞİM',
-    h1: 'Projenizi <em>masaya yatıralım.</em>',
+    h1: 'Projenizi Konuşalım',
     lead: 'İhale ortaklığı, kentsel dönüşüm ya da tedarik; konu ne olursa olsun mesajınızı doğru kişiye ulaştırırız.',
     form: {
       subject: 'Web sitesi iletişim formu',
@@ -236,7 +236,7 @@ const tr = {
     },
     info: { addr: 'Adres', phone: 'Telefon', mail: 'E-posta', hours: 'Çalışma saatleri', hoursValue: 'Pzt–Cuma · 08:30–18:00', directions: 'Yol tarifi al ↗' },
     mapTitle: 'MAKSEF ofis konumu haritası',
-    mapCaption: 'KONUM PLANI',
+    mapCaption: '',
   },
 
   projects: {
@@ -250,7 +250,7 @@ const tr = {
   project: {
     tag: 'PAFTA 04 <i></i> PROJE',
     kunye: 'KÜNYE',
-    client: 'İşveren / İdare', year: 'Yıl', yearOngoing: 'Başlangıç', location: 'Konum', category: 'Kategori', state: 'Durum', scale: 'Ölçek',
+    client: 'İşveren / İdare', year: 'Yıl', date: 'Tarih', yearOngoing: 'Başlangıç', location: 'Konum', category: 'Kategori', state: 'Durum', scale: 'Ölçek',
     scope: 'İş kapsamı', photos: 'Fotoğraflar', gallery: 'Fotoğraf galerisi', photo: 'Fotoğraf', open: 'Büyüt',
     beforeAfter: 'Önce / Sonra', before: 'ÖNCE', after: 'SONRA',
     baLabel: 'Önce ve sonra görselleri arasında geçiş',
@@ -435,8 +435,8 @@ const en: typeof tr = {
 
   taahhut: {
     tag: 'SHEET 02 <i></i> CONTRACTING',
-    h1: 'Public works, <em>public trust.</em>',
-    lead: 'We deliver construction, maintenance and repair works tendered by municipalities, universities and public bodies, in line with the contract terms, the works schedule and the budget.',
+    h1: 'Lorem ipsum, <em>dolor sit amet.</em>',
+    lead: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam.',
     strip: [
       ['Education & sports', 'Construction, maintenance and repair of school buildings, sports halls, outdoor courts and stands.'],
       ['Public buildings', 'Fire stations, hospital technical buildings, university campuses, prefab structures and public amenities.'],
@@ -448,7 +448,7 @@ const en: typeof tr = {
 
   kentsel: {
     tag: 'SHEET 03 <i></i> URBAN RENEWAL',
-    h1: 'Your old building, <em>a new beginning.</em>',
+    h1: 'Lorem ipsum, <em>consectetur elit.</em>',
     lead: "We demolish earthquake-vulnerable buildings and rebuild them to today's code, through a transparent process with every owner.",
     btnApply: 'Apply now',
     btnProjects: 'Our projects',
@@ -523,7 +523,7 @@ const en: typeof tr = {
   project: {
     tag: 'SHEET 04 <i></i> PROJECT',
     kunye: 'PROJECT DATA',
-    client: 'Client / Authority', year: 'Year', yearOngoing: 'Started', location: 'Location', category: 'Category', state: 'Status', scale: 'Scale',
+    client: 'Client / Authority', year: 'Year', date: 'Date', yearOngoing: 'Started', location: 'Location', category: 'Category', state: 'Status', scale: 'Scale',
     scope: 'Scope of work', photos: 'Photos', gallery: 'Photo gallery', photo: 'Photo', open: 'Enlarge',
     beforeAfter: 'Before / After', before: 'BEFORE', after: 'AFTER',
     baLabel: 'Slide between before and after images',

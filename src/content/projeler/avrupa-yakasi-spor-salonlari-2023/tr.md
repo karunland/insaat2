@@ -15,8 +15,8 @@ galeri:
   - ./04.jpg
 onecikan: true
 ihale:
-  sozlesme: "2023"
-  bitis: "2023"
+  sozlesme: "04/2023"
+  bitis: "12/2023"
 ---
 
 İstanbul Avrupa Yakası okul spor salonlarının zemin kaplamaları, çatı izolasyonları, aydınlatma ve mekanik tesisat yenilemeleri.

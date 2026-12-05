@@ -18,8 +18,8 @@ galeri:
   - ./07.jpg
 onecikan: true
 ihale:
-  sozlesme: "2024"
-  bitis: "2025"
+  sozlesme: "03/2024"
+  bitis: "03/2025"
 ---
 
 Deprem dayanımı yüksek, modern mimari ve yüksek enerji verimliliği standartlarıyla tamamlanan kentsel dönüşüm projesi.

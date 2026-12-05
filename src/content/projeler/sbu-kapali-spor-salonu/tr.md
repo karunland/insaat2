@@ -15,8 +15,8 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "2023"
-  bitis: "2024"
+  sozlesme: "04/2023"
+  bitis: "03/2024"
 ---
 
 Sağlık Bilimleri Üniversitesi tarihi Haydarpaşa yerleşkesinde kapalı spor salonunun kaba ve ince inşaat işleri.

@@ -17,8 +17,8 @@ galeri:
   - ./06.jpg
 onecikan: true
 ihale:
-  sozlesme: "2024"
-  bitis: "2025"
+  sozlesme: "03/2024"
+  bitis: "04/2025"
 ---
 
 İstanbul'daki park, koru ve sahil rekreasyon alanlarında modern, hijyenik, vandalizme dirençli ve engelli erişimli kent tuvaletleri imalatı.

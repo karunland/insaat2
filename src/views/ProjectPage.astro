@@ -25,9 +25,25 @@ const gallery = await Promise.all(
 );
 const og = await getImage({ src: d.kapak, width: 1200, format: 'jpg' });
 
+const formatMonthYear = (val: string) => {
+  const m = /^(\d{2})\/(\d{4})$/.exec(val.trim());
+  if (!m) return val;
+  const date = new Date(Number(m[2]), Number(m[1]) - 1, 1);
+  return new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : 'tr-TR', { month: 'long', year: 'numeric' }).format(date);
+};
+
+const hasMonthRange = Boolean(d.ihale?.sozlesme && /^\d{2}\/\d{4}$/.test(d.ihale.sozlesme));
+const dateLabel = d.durum === 'devam' ? pt.yearOngoing : hasMonthRange ? pt.date : pt.year;
+let dateValue = String(d.yil);
+if (hasMonthRange && d.ihale?.sozlesme) {
+  const start = formatMonthYear(d.ihale.sozlesme);
+  const end = d.ihale.bitis ? formatMonthYear(d.ihale.bitis) : '';
+  dateValue = end && end !== start ? `${start} – ${end}` : start;
+}
+
 const rows: [string, string][] = [];
 if (p.client) rows.push([pt.client, p.client.tam]);
-rows.push([d.durum === 'devam' ? pt.yearOngoing : pt.year, String(d.yil)]);
+rows.push([dateLabel, dateValue]);
 rows.push([pt.location, p.text.konum]);
 
 const others = all

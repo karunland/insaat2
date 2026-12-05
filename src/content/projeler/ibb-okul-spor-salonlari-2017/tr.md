@@ -15,7 +15,7 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "2017"
+  sozlesme: "10/2017"
 ---
 
 İstanbul'daki okul bahçelerine çelik konstrüksiyon ve betonarme taşıyıcı sistemli çağdaş spor salonlarının yapımı.

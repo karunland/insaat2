@@ -13,8 +13,8 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "2022"
-  bitis: "2022"
+  sozlesme: "03/2022"
+  bitis: "12/2022"
 ---
 
 İstanbul'daki itfaiye teşkilatına ait hizmet binalarının periyodik bakım, onarım ve altyapı güçlendirme çalışmaları.

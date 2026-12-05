@@ -15,8 +15,8 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "2022"
-  bitis: "2022"
+  sozlesme: "03/2022"
+  bitis: "12/2022"
 ---
 
 Anadolu Yakası'ndaki okul spor salonlarının bakım, onarım ve altyapı iyileştirme çalışmaları.

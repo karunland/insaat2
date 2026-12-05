@@ -16,8 +16,8 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "2024"
-  bitis: "2024"
+  sozlesme: "12/2024"
+  bitis: "12/2024"
 ---
 
 İSTON tesisleri bünyesinde modern prefabrik idari ofis binası ve endüstriyel depo yapısının hızlı ve güvenli montajı.

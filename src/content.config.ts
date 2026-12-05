@@ -36,6 +36,8 @@ const projeler = defineCollection({
             ikn: z.string().optional(),
             bedel: z.union([z.string(), z.number()]).optional(),
             kirim: z.union([z.string(), z.number()]).optional(),
+            sozlesme: z.string().optional(),
+            bitis: z.string().optional(),
           })
           .optional(),
       })

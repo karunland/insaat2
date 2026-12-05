@@ -15,8 +15,8 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "2024"
-  bitis: "2024"
+  sozlesme: "05/2024"
+  bitis: "12/2024"
 ---
 
 2024 yılı yatırım planı kapsamında Avrupa Yakasındaki okul spor salonlarının periyodik bakım, onarım ve modernizasyon işleri.
