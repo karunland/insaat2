@@ -85,7 +85,7 @@
 
   /* ---------- CAD imleç, kot göstergesi, yük yolu ---------- */
   var chX = $('.ch-x'), chY = $('.ch-y');
-  var hudX = $('#hudX'), hudY = $('#hudY'), hudKot = $('#hudKot');
+  var hudX = $('#hudX'), hudY = $('#hudY');
   var pad = function (n) { var s = n.toFixed(1); while (s.length < 6) s = '0' + s; return s; };
 
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
@@ -117,9 +117,7 @@
   var ticking = false;
   function onScroll() {
     ticking = false;
-    var y = window.scrollY, max = document.documentElement.scrollHeight - window.innerHeight;
-    var kot = max > 0 ? (y / max) * 24.5 : 0;
-    hudKot.textContent = kot < 0.005 ? '±0.00' : '−' + kot.toFixed(2);
+    var y = window.scrollY;
     document.body.classList.toggle('is-scrolled', y > 8);
 
     if (loadpath) {

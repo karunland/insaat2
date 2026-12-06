@@ -620,12 +620,11 @@ body[data-page="project"] .detail-head {
 .ch-x, .ch-y { position: absolute; background: var(--accent); opacity: .35; will-change: transform; }
 .ch-x { left: 0; right: 0; top: 0; height: 1px; }
 .ch-y { top: 0; bottom: 0; left: 0; width: 1px; }
-.hud { position: fixed; right: 16px; bottom: 16px; z-index: 50; display: flex; gap: 14px; padding: 8px 12px; background: var(--ink); color: var(--paper); font: 500 11px var(--f-mono); letter-spacing: .06em; pointer-events: none; }
+.hud { position: fixed; right: 16px; bottom: 16px; z-index: 50; display: none; gap: 14px; padding: 8px 12px; background: var(--ink); color: var(--paper); font: 500 11px var(--f-mono); letter-spacing: .06em; pointer-events: none; }
 .hud b { font-weight: 600; color: var(--accent-on-ink); font-variant-numeric: tabular-nums; }
-.hud-xy { display: none; }
 @media (hover: hover) and (pointer: fine) {
   body.cad-on .crosshair { display: block; }
-  .hud-xy { display: inline; }
+  .hud { display: flex; }
 }
 /* İmleç efekti aç/kapat düğmesi — yalnızca fareli cihazlarda görünür */
 .cursor-toggle {
@@ -641,7 +640,7 @@ body[data-page="project"] .detail-head {
 .cursor-toggle[aria-pressed="false"] svg { opacity: .45; }
 @media (hover: hover) and (pointer: fine) { .cursor-toggle { display: inline-flex; } }
 :root[data-cursor="off"] .crosshair,
-:root[data-cursor="off"] .hud-xy { display: none !important; }
+:root[data-cursor="off"] .hud { display: none !important; }
 
 /* ---------- Duyarlı ---------- */
 @media (max-width: 1080px) {
