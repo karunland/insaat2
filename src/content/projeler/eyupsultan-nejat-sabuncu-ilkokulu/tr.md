@@ -14,6 +14,7 @@ galeri:
   - ./03.jpg
   - ./04.jpg
 onecikan: false
+aktif: false
 ---
 
 2023 Yılı Avrupa Yakası Okul Spor Salonları ve Belediye Mülkleri Bakım ve Onarım İşi kapsamında Eyüpsultan Nejat Sabuncu İlkokulu bahçesinde gerçekleştirilen düzenleme ve yenileme çalışmaları.

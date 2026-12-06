@@ -14,11 +14,12 @@ const warned = new Set<string>();
 
 /** Tüm projeler, istenen dilde metinlerle; en yeniden eskiye sıralı. */
 export async function getProjects(lang: Lang): Promise<Project[]> {
-  const [tr, en, kurumlar] = await Promise.all([
+  const [allTr, en, kurumlar] = await Promise.all([
     getCollection('projeler'),
     getCollection('projelerEn'),
     getCollection('kurumlar'),
   ]);
+  const tr = allTr.filter((p) => p.data.aktif !== false);
   const enById = new Map(en.map((e) => [e.id, e]));
   const kurumById = new Map(kurumlar.map((k) => [k.id, k.data]));
 

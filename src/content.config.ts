@@ -25,11 +25,13 @@ const projeler = defineCollection({
         durum: z.enum(['tamamlandi', 'devam']),
         yil: z.number().int().min(1950).max(2100),
         isveren: reference('kurumlar').optional(),
-        kapak: image(),
+        kapak: image().optional(),
         galeri: z.array(image()).default([]),
         once: image().optional(),
         sonra: image().optional(),
         onecikan: z.boolean().default(false),
+        detay: z.boolean().default(true),
+        aktif: z.boolean().default(true),
         // Yalnızca iç kayıt içindir; hiçbir sayfada kullanılmaz, dolayısıyla yayına girmez.
         ihale: z
           .object({

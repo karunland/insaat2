@@ -23,7 +23,7 @@ const title = p.text.baslik;
 const gallery = await Promise.all(
   d.galeri.map(async (src, i) => ({ src, full: (await getImage({ src, width: 1800 })).src, alt: `${title} — ${pt.photo} ${i + 1}` })),
 );
-const og = await getImage({ src: d.kapak, width: 1200, format: 'jpg' });
+const og = d.kapak ? await getImage({ src: d.kapak, width: 1200, format: 'jpg' }) : null;
 
 const formatMonthYear = (val: string) => {
   const m = /^(\d{2})\/(\d{4})$/.exec(val.trim());
@@ -47,7 +47,7 @@ rows.push([dateLabel, dateValue]);
 rows.push([pt.location, p.text.konum]);
 
 const others = all
-  .filter((x) => x.id !== id)
+  .filter((x) => x.id !== id && Boolean(x.data.kapak) && x.data.detay !== false)
   .sort((a, b) => Number(b.data.kategori === d.kategori) - Number(a.data.kategori === d.kategori))
   .slice(0, 3);
 
@@ -63,7 +63,7 @@ const breadcrumb = {
 ---
 <Base lang={lang} page="project" navCurrent="projects" title={`${title} — MAKSEF`} description={p.text.ozet}
       alternates={{ tr: projectPath('tr', id), en: projectPath('en', id) }}
-      og={{ image: og.src, width: og.attributes.width as number, height: og.attributes.height as number, alt: title, type: 'article' }}
+      og={og ? { image: og.src, width: og.attributes.width as number, height: og.attributes.height as number, alt: title, type: 'article' } : undefined}
       jsonLd={[breadcrumb]}>
   <nav class="crumbs" aria-label={pt.breadcrumb}>
     <a href={ROUTES.home[lang]}>{t.common.nav.home}</a><span>/</span>
