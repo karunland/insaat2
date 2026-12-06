@@ -55,7 +55,7 @@ const principleScenes: RenovationScene[] = ['glazing', 'plaster', 'flooring'];
           <span class="ref-no">R-{String(i + 1).padStart(2, '0')}</span>
           <div class="ref-name"><strong>{r.kisa}</strong><span>{r.tam}</span></div>
           <span class="ref-meta">{r.cats.map((c) => t.common.cat[c]).join(' · ') || '—'}</span>
-          <span class="ref-count"><b>{r.count}</b> {a.refJobs}</span>
+          <span class="ref-count">{r.count > 0 && (<><b>{r.count}</b> {a.refJobs}</>)}</span>
         </li>
       ))}
     </ol>
