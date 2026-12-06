@@ -1,14 +1,12 @@
 ---
-baslik: "European Side School Gymnasiums Maintenance & Repair"
-konum: "European Side, Istanbul"
-olcek: "School Sports Complexes"
-ozet: "Comprehensive renewal of sports flooring, roof insulation, lighting, and mechanical systems in European side school gyms."
+baslik: "Silivri Selimpaşa MTAL Basketball Court Surface Coating & Line Marking"
+konum: "Silivri, Istanbul"
+olcek: "Outdoor Basketball Court"
+ozet: "Outdoor basketball court surface coating and line marking at Silivri Selimpaşa Vocational and Technical Anatolian High School under the IMM Facilities Maintenance Directorate 2023 European Side School Gymnasiums and Municipal Facilities contract."
 ---
 
-Comprehensive renewal of sports flooring, roof insulation, lighting, and mechanical systems in European side school gyms.
+Refurbishment of the outdoor basketball court at Silivri Selimpaşa Vocational and Technical Anatolian High School under the IMM Facilities Maintenance Directorate 2023 European Side School Gymnasiums and Municipal Facilities Maintenance contract.
 
-- Renewal of sports floor surfaces according to FIBA standards
-- Roof truss corrosion protection and waterproof insulation
-- Energy efficient LED sports hall lighting installation
-- Renovation of locker rooms, shower facilities, and sanitary plumbing
-- Fire safety and emergency egress upgrades
+- Surface cleaning and primer preparation of the outdoor court
+- Application of weather-resistant acrylic sports court surface coating
+- Standard-compliant basketball court line marking

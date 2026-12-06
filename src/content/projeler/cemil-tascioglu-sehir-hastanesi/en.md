@@ -1,5 +1,5 @@
 ---
-baslik: "Prof. Dr. Cemil Taşcıoğlu City Hospital Technical Building"
+baslik: "Prof. Dr. Cemil Taşcıoğlu City Hospital Technical Building Reconstruction"
 konum: "Şişli, Istanbul"
 olcek: "Hospital Technical Center"
 ozet: "Construction of the mission-critical technical center housing hospital emergency power, medical gases, and central HVAC facilities."

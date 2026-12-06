@@ -1,5 +1,5 @@
 ---
-baslik: "Prof. Dr. Cemil Taşcıoğlu Şehir Hastanesi Teknik Bina Yapımı"
+baslik: "Prof. Dr. Cemil Taşcıoğlu Şehir Hastanesi Teknik Bina Yeniden Yapımı"
 kategori: taahhut
 durum: tamamlandi
 yil: 2023

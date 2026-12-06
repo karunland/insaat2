@@ -1,28 +1,24 @@
 ---
-baslik: "Avrupa Yakası Okul Spor Salonları Bakım ve Onarımı"
+baslik: "Silivri Selimpaşa MTAL Basketbol Sahası Zemin Boyama ve Çizgi İşi"
 kategori: taahhut
 durum: tamamlandi
 yil: 2023
 isveren: ibb-tesisler
-konum: "Avrupa Yakası, İstanbul"
-olcek: "Okul Spor Kompleksleri"
-ozet: "İstanbul Avrupa Yakası okul spor salonlarının zemin kaplamaları, çatı izolasyonları, aydınlatma ve mekanik tesisat yenilemeleri."
+konum: "Silivri, İstanbul"
+olcek: "Açık Basketbol Sahası"
+ozet: "İBB Tesisler Bakım ve Onarım Müdürlüğü 2023 Yılı Avrupa Yakası Okul Spor Salonları ve Belediye Mülkleri Bakım ve Onarım İşi kapsamında Silivri Selimpaşa MTAL açık basketbol sahası zemin boyama ve çizgi uygulamaları."
 kapak: ./kapak.jpg
 galeri:
   - ./kapak.jpg
   - ./02.jpg
-  - ./03.jpg
-  - ./04.jpg
 onecikan: true
 ihale:
   sozlesme: "04/2023"
   bitis: "12/2023"
 ---
 
-İstanbul Avrupa Yakası okul spor salonlarının zemin kaplamaları, çatı izolasyonları, aydınlatma ve mekanik tesisat yenilemeleri.
+İBB Tesisler Bakım ve Onarım Müdürlüğü — 2023 Yılı Avrupa Yakası Okul Spor Salonları ve Belediye Mülkleri Bakım ve Onarım İşi kapsamında Silivri Selimpaşa Mesleki ve Teknik Anadolu Lisesi açık basketbol sahasının yenilenmesi.
 
-- Poliüretan ve parke spor zeminlerinin sökümü ve FIBA standartlarında yenilenmesi
-- Çatı makasları korozyon bakımı ve sandviç panel su yalıtımı
-- LED spor sahası aydınlatma sistemleri dönüşümü
-- Soyunma odaları, duşlar ve sıhhi tesisat hatlarının revizyonu
-- Yangın algılama ve acil durum tahliye sistemleri montajı
+- Açık saha zemininin temizlenmesi ve astar hazırlığı
+- Dış hava koşullarına dayanıklı akrilik spor sahası zemin boyası uygulaması
+- Standart ölçülere uygun basketbol sahası oyun çizgilerinin çizilmesi
