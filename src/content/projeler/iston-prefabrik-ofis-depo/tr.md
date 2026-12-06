@@ -16,7 +16,7 @@ galeri:
   - ./kapak.jpg
 onecikan: false
 ihale:
-  sozlesme: "12/2024"
+  sozlesme: "06/2024"
   bitis: "12/2024"
 ---
 

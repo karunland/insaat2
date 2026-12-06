@@ -32,18 +32,13 @@ const formatMonthYear = (val: string) => {
   return new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : 'tr-TR', { month: 'long', year: 'numeric' }).format(date);
 };
 
-const hasMonthRange = Boolean(d.ihale?.sozlesme && /^\d{2}\/\d{4}$/.test(d.ihale.sozlesme));
-const dateLabel = d.durum === 'devam' ? pt.yearOngoing : hasMonthRange ? pt.date : pt.year;
-let dateValue = String(d.yil);
-if (hasMonthRange && d.ihale?.sozlesme) {
-  const start = formatMonthYear(d.ihale.sozlesme);
-  const end = d.ihale.bitis ? formatMonthYear(d.ihale.bitis) : '';
-  dateValue = end && end !== start ? `${start} – ${end}` : start;
-}
+const hasStartMonth = Boolean(d.ihale?.sozlesme && /^\d{2}\/\d{4}$/.test(d.ihale.sozlesme));
+const dateLabel = hasStartMonth || d.durum === 'devam' ? pt.yearOngoing : pt.year;
+const dateValue = hasStartMonth && d.ihale?.sozlesme ? formatMonthYear(d.ihale.sozlesme) : String(d.yil);
 
 const rows: [string, string][] = [];
 if (p.client) rows.push([pt.client, p.client.tam]);
-rows.push([dateLabel, dateValue]);
+if (!d.tarihGizle) rows.push([dateLabel, dateValue]);
 rows.push([pt.location, p.text.konum]);
 
 const others = all

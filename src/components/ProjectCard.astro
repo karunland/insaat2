@@ -36,7 +36,7 @@ const Tag = hasDetail ? "a" : "article";
   }
   <div class="sheet-meta">
     <span class="sheet-meta-left">
-      {p.data.yil} / {t.common.cat[p.data.kategori]}
+      {p.data.tarihGizle ? t.common.cat[p.data.kategori] : `${p.data.yil} / ${t.common.cat[p.data.kategori]}`}
     </span>
     <span class="sheet-status" data-status={p.data.durum}>
       {t.common.status[p.data.durum]}

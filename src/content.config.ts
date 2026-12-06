@@ -32,6 +32,7 @@ const projeler = defineCollection({
         onecikan: z.boolean().default(false),
         detay: z.boolean().default(true),
         aktif: z.boolean().default(true),
+        tarihGizle: z.boolean().default(false),
         // Yalnızca iç kayıt içindir; hiçbir sayfada kullanılmaz, dolayısıyla yayına girmez.
         ihale: z
           .object({

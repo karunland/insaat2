@@ -12,9 +12,6 @@ galeri:
   - ./kapak.jpg
   - ./02.jpg
 onecikan: true
-ihale:
-  sozlesme: "04/2023"
-  bitis: "12/2023"
 ---
 
 İBB Tesisler Bakım ve Onarım Müdürlüğü — 2023 Yılı Avrupa Yakası Okul Spor Salonları ve Belediye Mülkleri Bakım ve Onarım İşi kapsamında Silivri Selimpaşa Mesleki ve Teknik Anadolu Lisesi açık basketbol sahasının yenilenmesi.

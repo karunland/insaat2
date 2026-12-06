@@ -14,6 +14,7 @@ galeri:
   - ./04.jpg
   - ./kapak.jpg
 onecikan: false
+aktif: false
 ihale:
   sozlesme: "10/2017"
 ---
