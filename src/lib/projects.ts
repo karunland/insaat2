@@ -50,8 +50,10 @@ export async function getProjects(lang: Lang): Promise<Project[]> {
 /** Hakkımızda sayfası için referans kurumlar ve proje sayıları. */
 export async function getReferences(lang: Lang) {
   const [kurumlar, projects] = await Promise.all([getCollection('kurumlar'), getProjects(lang)]);
-  return kurumlar.map((k) => {
-    const jobs = projects.filter((p) => p.data.isveren?.id === k.id);
-    return { id: k.id, ...k.data[lang], count: jobs.length, cats: [...new Set(jobs.map((p) => p.data.kategori))] };
-  });
+  return kurumlar
+    .map((k) => {
+      const jobs = projects.filter((p) => p.data.isveren?.id === k.id);
+      return { id: k.id, ...k.data[lang], count: jobs.length, cats: [...new Set(jobs.map((p) => p.data.kategori))] };
+    })
+    .filter((r) => r.count > 0);
 }

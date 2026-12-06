@@ -9,8 +9,7 @@ import Testimonials from '../components/Testimonials.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { SITE } from '../config/site.mjs';
 import { ROUTES, useT, type Lang } from '../i18n/ui';
-import { getProjects } from '../lib/projects';
-import { getCollection } from 'astro:content';
+import { getProjects, getReferences } from '../lib/projects';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -24,7 +23,7 @@ const n = featured.length < 3 ? featured.length : Math.min(6, featured.length - 
 const years = new Date().getFullYear() - SITE.foundedYear;
 // Proje ve kurum sayıları içerikten otomatik hesaplanır; yeni proje eklendikçe güncellenir
 const completed = allProjects.filter((p) => p.data.durum === 'tamamlandi').length;
-const institutions = (await getCollection('kurumlar')).length;
+const institutions = (await getReferences(lang)).length;
 const stats = [
   { v: years, s: '', label: h.numbers.years },
   { v: completed, s: '', label: h.numbers.projects },
